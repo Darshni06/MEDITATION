@@ -2,36 +2,22 @@
   "expo": {
     "name": "Prana",
     "slug": "prana-breath-app",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "dark",
-    "splash": {
-      "backgroundColor": "#070710"
-    },
+    "userInterfaceStyle": "automatic",
+    "splash": { "backgroundColor": "#070710" },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#070710"
       },
       "package": "com.prana.breathapp",
-      "permissions": [
-        "VIBRATE",
-        "android.permission.MODIFY_AUDIO_SETTINGS"
-      ]
+      "permissions": ["VIBRATE"]
     },
     "plugins": [
-      [
-        "expo-av",
-        {
-          "microphonePermission": false
-        }
-      ]
-    ],
-    "extra": {
-      "eas": {
-        "projectId": "8af3562e-b213-4169-bead-89991af5d7d5"
-      }
-    }
+      ["expo-av", { "microphonePermission": false }],
+      "expo-keep-awake"
+    ]
   }
 }
